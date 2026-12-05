@@ -290,11 +290,9 @@ hl.bind('SUPER + SHIFT + CONTROL + W', hl.dsp.exec_cmd('sudo grub-reboot 2 && ~/
 
 hl.bind('SUPER + SHIFT + CONTROL + S', hl.dsp.exec_cmd(suspend), { locked = true })
 hl.bind('XF86Sleep ', hl.dsp.exec_cmd(suspend), { locked = true })
-hl.bind(
-    'SUPER + SHIFT + CONTROL + H',
-    hl.dsp.exec_cmd('~/.config/scripts/hibernate.sh; if [[ ! -f /etc/encrypted ]]; then ' .. lock .. ' fi'),
-    { locked = true }
-)
+hl.bind('SUPER + SHIFT + CONTROL + H', hl.dsp.exec_cmd(
+    'bash -c "~/.config/scripts/hibernate.sh; if [[ ! -f /etc/encrypted ]]; then ' .. lock .. '; fi"'
+), { locked = true })
 
 -- Client manipulation
 hl.bind('SUPER + SHIFT + C', hl.dsp.window.close())
