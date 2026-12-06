@@ -37,7 +37,7 @@ packages="$(arch_strap_install)"
 flag="$([ "$(whoami)" != 'root' ] && echo '-N' || true)"
 pacstrap -C "$INSTALL_DIR"/etc/pacman.conf -c -G -M $flag "$INSTALL_DIR" $packages
 
-# restore original config
-"$DOTDIR"/system-install/profile/arch/scripts/copy-pacman-config.sh
+# restore original config (in the target, never on the host)
+"$DOTDIR"/system-install/profile/arch/scripts/copy-pacman-config.sh "$INSTALL_DIR"
 
 info "Done"
