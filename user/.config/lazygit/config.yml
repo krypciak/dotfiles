@@ -23,3 +23,5 @@ customCommands:
       - type: 'input'
         title: 'Commit message'
     command: "git commit --allow-empty -m {{index .PromptResponses 0}}"
+update:
+  method: never
