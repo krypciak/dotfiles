@@ -98,7 +98,6 @@ if [[ ! -v FOR_ROOT ]]; then
     inst link .config/river
     inst link .config/gammastep
     inst link .config/fuzzel
-    inst link .config/swaylock
     inst link .config/fnott
     inst link .config/hypr
     inst link .config/waybar

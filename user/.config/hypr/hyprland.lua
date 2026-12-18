@@ -269,7 +269,7 @@ hl.bind('ALT + R', hl.dsp.exec_cmd(menu))
 hl.bind('XF86Open', hl.dsp.exec_cmd(menu))
 
 -- Power options
-local lock = 'playerctl pause -a; swaylock'
+local lock = 'playerctl pause -a; hyprlock'
 local suspend = '~/.config/scripts/suspend.sh; ' .. lock
 local reboot = '~/.config/scripts/reboot.sh'
 local poweroff = '~/.config/scripts/poweroff.sh'

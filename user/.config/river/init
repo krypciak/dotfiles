@@ -101,11 +101,11 @@ for mode in normal locked; do
     riverctl map $mode Super+Shift+Control R spawn '$HOME/.config/scripts/reboot.sh'
     riverctl map $mode Super+Shift+Control T spawn '$HOME/.config/scripts/soft-reboot.sh'
     riverctl map $mode Super+Shift+Control W spawn 'sudo grub-reboot 2; $HOME/.config/scripts/reboot.sh'
-    riverctl map $mode Super+Shift+Control S spawn 'playerctl pause -a; $HOME/.config/scripts/suspend.sh; swaylock'
-    riverctl map $mode Super+Shift+Control H spawn '$HOME/.config/scripts/hibernate.sh; swaylock'
+    riverctl map $mode Super+Shift+Control S spawn 'playerctl pause -a; $HOME/.config/scripts/suspend.sh; hyprlock'
+    riverctl map $mode Super+Shift+Control H spawn '$HOME/.config/scripts/hibernate.sh; hyprlock'
 done
 riverctl map normal Super+Shift+Control M spawn 'touch /tmp/restart_river; riverctl exit'
-riverctl map normal Super+Shift+Control L spawn 'playerctl pause -a; swaylock'
+riverctl map normal Super+Shift+Control L spawn 'playerctl pause -a; hyprlock'
 
 # Client manipulation
 riverctl map normal Super+Shift C close
